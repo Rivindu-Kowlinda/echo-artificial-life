@@ -1,6 +1,23 @@
+# Dependencies and generated builds
 node_modules/
 dist/
-.DS_Store
-*.local
-.openai/local/
+coverage/
 *.tsbuildinfo
+
+# Machine-local files and secrets
+.DS_Store
+*.log
+*.local
+.env
+.env.*
+!.env.example
+
+# Local simulation state (large, private, and generated)
+backend/data/
+
+# Former hosting metadata is not part of this local-only project
+.openai/
+
+# Raw capture sessions and packaged portfolio exports
+capture-source/
+portfolio-kit/

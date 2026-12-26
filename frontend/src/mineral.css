@@ -1,0 +1,563 @@
+/* The ECHO instrument: neutral graphite, sea-glass, slate and cool bone.
+   Colour marks measurements; quiet surfaces keep the neural field central. */
+:root {
+  --bg: #0c1011;
+  --panel: #14191a;
+  --border: #303b3b;
+  --muted: #8b9996;
+  --mint: #a7c4b8;
+  --purple: #94a7b4;
+  --blue: #99b7bc;
+  --amber: #c4aa83;
+  --ink: #d8ddd6;
+  --surface: #13191a;
+  --line: #2b3636;
+  color: var(--ink);
+  background: var(--bg);
+}
+body {
+  background: var(--bg);
+}
+button,
+input,
+select {
+  border-radius: 2px;
+}
+button,
+input,
+select {
+  background: #182021;
+  border-color: #384443;
+  color: #c2ceca;
+}
+button:hover {
+  background: #222d2c;
+  border-color: #6d817b;
+  box-shadow: none;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline-color: #b6cfc2;
+}
+input[type="checkbox"],
+input[type="range"] {
+  accent-color: var(--mint);
+}
+.sidebar {
+  background: #101516;
+  border-right-color: var(--line);
+}
+.brand-icon,
+.experiment-symbol {
+  color: #b4c9bf;
+}
+.brand strong {
+  color: #e0e4dd;
+  font-weight: 450;
+}
+.brand small {
+  color: #91a19c;
+}
+.experiment-card {
+  background: #171f20;
+  border-color: #35413f;
+}
+.experiment-symbol {
+  background: #23302c;
+  border-color: #3d5149;
+}
+.sidebar nav button.active {
+  background: linear-gradient(90deg, #283a334f, #1a252130);
+  border-color: #3a4d44;
+  color: #d5e0d7;
+  box-shadow: inset 2px 0 #adc7b7;
+}
+.sidebar nav button:hover {
+  background: #1e2826;
+}
+.workspace {
+  background:
+    radial-gradient(ellipse at 70% 5%, #576a6211, transparent 42%), #0d1213;
+}
+.workspace::before {
+  background: radial-gradient(ellipse, #7a96860b, transparent 68%);
+}
+.topbar {
+  background: #101617ed;
+  border-bottom-color: var(--line);
+}
+.page-heading h1,
+.neural-intro h1 {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  color: #e0e3db;
+}
+.eyebrow,
+.metric-label {
+  color: #9aaca5;
+}
+.panel,
+.metric-card,
+.scenario {
+  background: linear-gradient(145deg, #182020bf, #12191abf);
+  border-color: #34403f;
+  box-shadow: inset 0 1px #dde3d706;
+}
+.panel::after {
+  border-color: #9aafa34d;
+}
+.metric-card {
+  border-top-color: #6b8174;
+}
+.meter-track,
+.sensory-mini .meter-track {
+  background: #2a3733;
+}
+.meter.mint .meter-track i {
+  background: linear-gradient(90deg, #546f62, #adcabc);
+}
+.meter.purple .meter-track i {
+  background: linear-gradient(90deg, #596e7a, #b0bec5);
+}
+.badge.green {
+  color: #bfd1c2;
+  background: #25382e59;
+  border-color: #47615273;
+}
+.primary-button {
+  background: #c6d5c5;
+  border-color: #cfdccc;
+  color: #1c2922;
+}
+.primary-button:hover {
+  background: #e0e9d9;
+  color: #1c2922;
+}
+.secondary-button {
+  background: #1b2823;
+  border-color: #43584c;
+}
+.engine-status {
+  border-top-color: var(--line);
+}
+.engine-status .live-dot,
+.status-dot {
+  background: #b0ceb8;
+  box-shadow: 0 0 8px #9dbda347;
+}
+.neural-preview {
+  background: #101819;
+  border-color: #3c5149;
+}
+
+/* The neural chamber has a single frame, with restrained supporting rails. */
+.neural-workspace .view.neural-lab {
+  margin-top: 20px;
+}
+.neural-intro {
+  margin-bottom: 19px;
+}
+.neural-intro .eyebrow {
+  color: #9aafa2;
+  font-size: 8px;
+  letter-spacing: 1.7px;
+  margin-bottom: 10px;
+}
+.neural-intro h1 {
+  font-size: clamp(27px, 2.5vw, 36px);
+  line-height: 1.1;
+}
+.neural-intro h1 > span {
+  color: #a3b9a5;
+}
+.neural-intro p {
+  color: #98a7a2;
+  margin-top: 9px;
+  font-size: 11px;
+}
+.neural-specimen {
+  border-right-color: #879f90;
+}
+.neural-specimen > span {
+  color: #96a99e;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+.neural-specimen strong {
+  color: #d5dfd6;
+  font-size: 22px;
+}
+.neural-specimen i {
+  color: #8c9e93;
+}
+.neural-specimen select {
+  background: #192321;
+  border-color: #40534a;
+  color: #d2ded3;
+  font-size: 9px;
+}
+.lab-toolbar {
+  border-bottom-color: #38453f;
+  margin-bottom: 13px;
+}
+.lab-toolbar .segmented button {
+  color: #9faea6;
+}
+.lab-toolbar .segmented button:hover,
+.lab-toolbar .segmented button.active {
+  color: #e0e7dc;
+}
+.lab-toolbar .segmented button::after {
+  background: #b8cdb8;
+  box-shadow: 0 0 9px #adc5aa43;
+}
+.toolbar-actions button {
+  background: #192322;
+  border-color: #34473f;
+  color: #b0c3b7;
+}
+.toolbar-actions button.active {
+  background: #293c31;
+  border-color: #5b7963;
+  color: #d2e0ce;
+}
+.lab-status,
+.lab-status > span:last-child {
+  color: #9cafa3;
+  font-size: 8px;
+}
+.lab-status .status-dot,
+.field-readout .live-dot,
+.monitor-note .status-dot {
+  background: #b7d2bb;
+  box-shadow: 0 0 7px #a3c5a950;
+}
+.signature-layout {
+  border-color: #45544c;
+  background: #0c1011;
+  box-shadow:
+    0 18px 55px #00000030,
+    inset 0 1px #dde2d710;
+}
+.signature-layout::before,
+.signature-layout::after {
+  border-color: #acbba9;
+}
+.signature-world,
+.intelligence-monitor {
+  background: linear-gradient(160deg, #172021, #12191a 72%);
+  border-color: #36433e;
+}
+.signature-layout .section-label {
+  border-bottom-color: #36443e;
+  color: #88a391;
+}
+.signature-layout .section-label span,
+.signature-layout .section-label b {
+  color: #a6b8ac;
+  font-size: 8px;
+}
+.signature-layout .section-label span {
+  letter-spacing: 0.8px;
+}
+.subject-lock::after {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 24%,
+    #10171644 84%
+  );
+  box-shadow: inset 0 0 40px #0c141650;
+}
+.subject-reticle {
+  border-color: #b0c6ac36;
+}
+.subject-coordinates {
+  color: #91a59a;
+  border-color: #34443d;
+}
+.subject-coordinates b {
+  color: #bacbbd;
+}
+.signature-world-info {
+  border-color: #34443d;
+}
+.sensory-mini .eyebrow {
+  color: #9fb4a5;
+  font-size: 8px;
+}
+.sensory-mini .meter > div:first-child {
+  color: #a5b7ab;
+  font-size: 9px;
+}
+.signature-brain,
+.immersive-lab {
+  background: #0c1011;
+}
+.signature-brain .section-label {
+  background: #141b1aaa;
+}
+.field-readout,
+.field-coordinate,
+.field-coordinate > span {
+  color: #8da499;
+  font-size: 7px;
+}
+.field-readout > span:first-child,
+.field-readout b {
+  color: #b9cec0;
+}
+.brain-atmosphere {
+  background:
+    radial-gradient(ellipse at 44% 48%, #718b7712, transparent 48%),
+    radial-gradient(ellipse at 80% 52%, #9b89610a, transparent 35%);
+  opacity: 0.5;
+}
+.brain-atmosphere::after {
+  background-image:
+    linear-gradient(#92a99a30 1px, transparent 1px),
+    linear-gradient(90deg, #92a99a30 1px, transparent 1px);
+}
+.field-coordinate i {
+  background: #829b88;
+}
+.brain-caption,
+.brain-layer-labels span,
+.brain-legend {
+  color: #8fa99a;
+}
+.brain-caption {
+  font-size: 8px;
+}
+.brain-tools button {
+  color: #b2c9b9;
+  border-color: #3d5146;
+  background: #1b2923b5;
+}
+.brain-layer-labels {
+  border-top-color: #86a28a2b;
+}
+.brain-layer-labels span {
+  font-size: 7px;
+}
+.brain-layer-labels span::before {
+  background: #97ae9b66;
+}
+.brain-layer-labels b {
+  color: #bdcdbd;
+  font-size: 8px;
+}
+.brain-legend {
+  border-top-color: #344239;
+  font-size: 8px;
+  gap: 16px;
+}
+.brain-legend .blue {
+  background: #96bdaa;
+  color: #96bdaa;
+}
+.brain-legend .purple {
+  background: #9daeb7;
+  color: #9daeb7;
+}
+.brain-legend .amber {
+  background: #d1ad7d;
+  color: #d1ad7d;
+}
+.response-heading,
+.monitor-block {
+  border-bottom-color: #34423a;
+}
+.response-heading > span,
+.response-heading small,
+.monitor-block .eyebrow > span {
+  color: #93aa9a;
+  font-size: 7px;
+}
+.response-heading strong {
+  font-family: "IBM Plex Sans", sans-serif;
+  color: #d8e1d5;
+  font-weight: 400;
+}
+.monitor-block .eyebrow {
+  color: #aebfad;
+  font-size: 8px;
+}
+.monitor-block .meter > div:first-child {
+  color: #afc0b3;
+}
+.monitor-block .meter b,
+.monitor-block .key-values b {
+  color: #d2dfd0;
+}
+.monitor-block .key-values > span {
+  border-color: #2f3e37;
+}
+.monitor-block .meter-track {
+  background: repeating-linear-gradient(
+    90deg,
+    #3c5142 0,
+    #3c5142 1px,
+    transparent 1px,
+    transparent 10%
+  );
+}
+.monitor-block .meter-track i {
+  box-shadow: 0 0 8px #a8c8ad24;
+}
+.monitor-block .meter-track i::after {
+  background: #e5eadb;
+}
+.monitor-note,
+.monitor-note p {
+  color: #a0b3a5;
+  font-size: 8px;
+}
+.channel-inspect {
+  display: block;
+  width: 100%;
+  padding: 5px 4px;
+  margin: 0 -4px 1px;
+  box-sizing: content-box;
+  border: 0;
+  text-align: left;
+  border-radius: 0;
+  background: transparent;
+}
+.channel-inspect:hover {
+  background: #adc5af0a;
+}
+.channel-inspect[aria-pressed="true"] {
+  background: #adc5af12;
+  box-shadow: inset 1px 0 #b4cdb9;
+}
+.channel-inspect .meter {
+  margin-bottom: 0;
+}
+.channel-inspect .meter > div:first-child {
+  margin-bottom: 6px;
+}
+.channel-hint {
+  margin-top: 11px;
+  color: #84998c;
+  font: 8px/1.7 var(--mono);
+}
+.observation-chain {
+  background: #151e1d;
+  border-color: #415449;
+  padding: 17px 22px;
+}
+.observation-chain small,
+.observation-chain em,
+.observation-chain > i {
+  color: #94b29c;
+}
+.observation-chain small {
+  font-size: 7px;
+  letter-spacing: 0.9px;
+}
+.observation-chain span,
+.neural-event p {
+  color: #b6c7b7;
+}
+.observation-chain b {
+  color: #dde4d8;
+}
+.neural-event {
+  border-bottom-color: #394b3f;
+}
+.neural-event .event-mark {
+  background: #b6c9a9;
+}
+.neural-event small,
+.neural-event time,
+.neural-controls {
+  color: #9eb3a3;
+}
+.neural-event small {
+  font-size: 7px;
+}
+.neural-controls {
+  font-size: 9px;
+}
+.neural-controls input {
+  accent-color: #a8c6ae;
+}
+.neural-controls button,
+.neural-controls select {
+  border-color: #405548;
+  color: #becfbe;
+}
+.neural-controls select,
+.neural-detail-grid .panel,
+.comparison-select {
+  background: #17211e;
+}
+.neural-detail-grid .panel {
+  border-top-color: #647f6c;
+}
+.neural-detail-grid .panel-heading h3 {
+  color: #cfdbcd;
+}
+.neural-detail-grid .microscope-placeholder {
+  color: #95a89c;
+}
+.comparison-select {
+  border-left-color: #91a98f;
+  color: #baccbc;
+}
+@keyframes event-arrival {
+  0% {
+    box-shadow: 0 0 0 0 #afc4a444;
+  }
+  100% {
+    box-shadow: 0 0 0 12px #afc4a400;
+  }
+}
+@media (max-width: 1100px) {
+  .signature-layout .section-label span {
+    font-size: 7px;
+  }
+  .brain-legend {
+    font-size: 7px;
+    gap: 10px;
+  }
+}
+@media (max-width: 570px) {
+  .neural-intro h1 {
+    font-size: 29px;
+  }
+  .neural-intro p {
+    font-size: 10px;
+  }
+  .field-readout {
+    font-size: 6px;
+  }
+  .field-coordinate {
+    font-size: 6px;
+    letter-spacing: 0.7px;
+  }
+  .brain-caption {
+    font-size: 7px;
+  }
+  .brain-layer-labels span {
+    font-size: 6px;
+    letter-spacing: 0.6px;
+  }
+  .brain-layer-labels b {
+    font-size: 7px;
+  }
+  .brain-legend {
+    font-size: 7px;
+    gap: 12px;
+  }
+  .signature-world,
+  .intelligence-monitor {
+    border-top-color: #36433e;
+  }
+  .observation-chain {
+    padding: 20px 15px;
+  }
+}

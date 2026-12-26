@@ -1,0 +1,21 @@
+{
+  "name": "@echo/backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc --noEmit && esbuild src/index.ts src/comparison-process.ts --bundle --platform=node --format=esm --packages=external --outdir=dist",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "@types/node": "^22.18.0",
+    "tsx": "^4.20.5",
+    "esbuild": "^0.25.11",
+    "typescript": "~5.9.3"
+  }
+}
